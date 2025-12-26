@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pdfplumber
+python-docx
+pytesseract
+Pillow
+pandas
+faiss-cpu
+sentence-transformers
+openai
+python-dotenv
+requests
